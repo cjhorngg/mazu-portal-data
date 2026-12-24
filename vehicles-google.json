@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-11-20T17:52:10.732Z",
+  "updatedAt": "2026-12-24T05:04:48.986Z",
   "count": 8,
   "data": [
     {
       "carPlate": "ZenLife",
       "name": "李欣潔",
       "mobile": "0955888999",
-      "fixTime": "2026-11-21T09:51:46+08:00",
-      "latitude": "25.05078353",
-      "longitude": "121.5543365",
+      "fixTime": "2026-12-24T21:03:57+08:00",
+      "latitude": "24.67175474",
+      "longitude": "121.7810669",
       "coordinateSystem": "wgs84",
-      "address": "105台灣臺北市松山區美仁里寧安街60巷3號"
+      "address": "265台灣宜蘭縣羅東鎮羅莊里新群南路23號"
     },
     {
       "carPlate": "行李車",
@@ -66,7 +66,7 @@
       "carPlate": "媽祖",
       "name": "GPS",
       "mobile": "0912345678",
-      "fixTime": "2026-11-20T21:46:14+08:00",
+      "fixTime": "2026-12-24T20:55:22+08:00",
       "latitude": "24.571413",
       "longitude": "120.709244",
       "coordinateSystem": "wgs84",
@@ -76,7 +76,7 @@
       "carPlate": "頭旗",
       "name": "GPS",
       "mobile": "0912345678",
-      "fixTime": "2026-10-15T11:20:19+08:00",
+      "fixTime": "2026-12-07T03:35:58+08:00",
       "latitude": "25.051593",
       "longitude": "121.287416",
       "coordinateSystem": "wgs84",
