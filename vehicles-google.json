@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2027-01-02T03:41:36.086Z",
+  "updatedAt": "2027-01-02T03:45:59.123Z",
   "count": 8,
   "data": [
     {
       "carPlate": "ZenLife",
       "name": "李欣潔",
       "mobile": "0955888999",
-      "fixTime": "2026-12-24T21:03:57+08:00",
-      "latitude": "24.67175474",
-      "longitude": "121.7810669",
+      "fixTime": "2027-01-02T19:45:38+08:00",
+      "latitude": "24.94169884",
+      "longitude": "121.3851128",
       "coordinateSystem": "wgs84",
-      "address": "265台灣宜蘭縣羅東鎮羅莊里新群南路23號"
+      "address": "237台灣新北市三峽區三樹路189號"
     },
     {
       "carPlate": "行李車",
